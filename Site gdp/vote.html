@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Votez pour nous !</title>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap)" rel="stylesheet">
+
+  <style>
+    body {
+      background: radial-gradient(circle at center, #141414 0%, #0e0e0e 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      font-family: 'Playfair Display', serif;
+    }
+
+    h1 {
+      font-size: 4.5em;
+      color: #f5e79e;
+      letter-spacing: 3px;
+      position: relative;
+      text-shadow: 0 0 20px rgba(255,215,0,0.6);
+      animation: glowPulse 3s infinite ease-in-out;
+      z-index: 2;
+    }
+
+    @keyframes glowPulse {
+      0% { text-shadow: 0 0 20px rgba(255,215,0,0.4); color: #e0ca69; }
+      50% { text-shadow: 0 0 60px rgba(255,215,0,0.9); color: #fff0ac; }
+      100% { text-shadow: 0 0 20px rgba(255,215,0,0.4); color: #e0ca69; }
+    }
+
+    .light-effect {
+      position: absolute;
+      width: 450px;
+      height: 450px;
+      background: radial-gradient(circle, rgba(255,215,0,0.25) 0%, transparent 70%);
+      border-radius: 50%;
+      animation: spinLight 8s linear infinite;
+      filter: blur(20px);
+      z-index: 1;
+    }
+
+    @keyframes spinLight {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="light-effect"></div>
+  <h1>VOTEZ POUR NOUS !</h1>
+</body>
+</html>
